@@ -142,7 +142,7 @@
     (string/ends-with? uri ".bb") :clj
     (string/ends-with? uri ".cljd") :clj
     (string/ends-with? uri ".clj_kondo") :clj
-    (string/ends-with? uri ".jank") :clj
+    (string/ends-with? uri ".cljn") :clj
     (string/ends-with? uri ".cljr") :clj
     (string/ends-with? uri ".lpy") :clj
     :else :unknown))
@@ -156,7 +156,7 @@
     (string/ends-with? uri ".bb") #{:clj}
     (string/ends-with? uri ".cljd") #{:clj}
     (string/ends-with? uri ".clj_kondo") #{:clj}
-    (string/ends-with? uri ".jank") #{:clj}
+    (string/ends-with? uri ".cljn") #{:clj}
     (string/ends-with? uri ".cljr") #{:clj}
     (string/ends-with? uri ".lpy") #{:clj}
     :else #{}))
